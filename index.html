@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      margin: 20px;
+      padding-left: 30px;
+      border-left: 2px solid #007bff;
+    }
+
+    .event {
+      margin: 20px 0;
+      position: relative;
+    }
+
+    .event::before {
+      content: "";
+      position: absolute;
+      left: -10px;
+      top: 0;
+      width: 15px;
+      height: 15px;
+      background-color: #007bff;
+      border-radius: 50%;
+    }
+  </style>
+</head>
+<body>
+  <h3><i>Question No:10 "Style a timeline for a project or life journey."</i></h3>
+  <p><i><b>Hint:</b> use vertical flexbox or pseudu-elements like :: before.</i></p>
+  <hr>
+  <h5 style="color: green;"><i>Answer :</i></h5>
+  <div class="timeline">
+    <div class="event">Started School - 2010</div>
+    <div class="event">Graduated - 2016</div>
+    <div class="event">First Job - 2018</div>
+  </div>
+
+</body>
+</html>
